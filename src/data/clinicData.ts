@@ -1,14 +1,25 @@
+import heroVetDogCatImg from '../assets/images/hero_vet_dog_cat_1795252348170.jpg';
+import welcomeVetCareImg from '../assets/images/welcome_vet_care_1795252346358.jpg';
+import serviceDiagnosticsLabImg from '../assets/images/service_diagnostics_lab_1795252345665.jpg';
+import servicePreventiveDentalImg from '../assets/images/service_preventive_dental_1795252346015.jpg';
+import serviceSurgeryRecoveryImg from '../assets/images/service_surgery_recovery_1795252345143.jpg';
+import facilityWaitingLoungeImg from '../assets/images/facility_waiting_lounge_1795252344683.jpg';
+import doctorPortraitLeadImg from '../assets/images/doctor_portrait_lead_1795252349159.jpg';
+import doctorPortraitFelineImg from '../assets/images/doctor_portrait_feline_1795252346052.jpg';
+import blogSeniorDogImg from '../assets/images/blog_senior_dog_1795252346080.jpg';
+import blogCatNutritionImg from '../assets/images/blog_cat_nutrition_1795252346422.jpg';
+
 export const MEDIA = {
-  heroVetDogCat: '/src/assets/images/hero_vet_dog_cat_1795252348170.jpg',
-  welcomeVetCare: '/src/assets/images/welcome_vet_care_1795252346358.jpg',
-  serviceDiagnosticsLab: '/src/assets/images/service_diagnostics_lab_1795252345665.jpg',
-  servicePreventiveDental: '/src/assets/images/service_preventive_dental_1795252346015.jpg',
-  serviceSurgeryRecovery: '/src/assets/images/service_surgery_recovery_1795252345143.jpg',
-  facilityWaitingLounge: '/src/assets/images/facility_waiting_lounge_1795252344683.jpg',
-  doctorPortraitLead: '/src/assets/images/doctor_portrait_lead_1795252349159.jpg',
-  doctorPortraitFeline: '/src/assets/images/doctor_portrait_feline_1795252346052.jpg',
-  blogSeniorDog: '/src/assets/images/blog_senior_dog_1795252346080.jpg',
-  blogCatNutrition: '/src/assets/images/blog_cat_nutrition_1795252346422.jpg',
+  heroVetDogCat: heroVetDogCatImg,
+  welcomeVetCare: welcomeVetCareImg,
+  serviceDiagnosticsLab: serviceDiagnosticsLabImg,
+  servicePreventiveDental: servicePreventiveDentalImg,
+  serviceSurgeryRecovery: serviceSurgeryRecoveryImg,
+  facilityWaitingLounge: facilityWaitingLoungeImg,
+  doctorPortraitLead: doctorPortraitLeadImg,
+  doctorPortraitFeline: doctorPortraitFelineImg,
+  blogSeniorDog: blogSeniorDogImg,
+  blogCatNutrition: blogCatNutritionImg,
 } as const;
 
 export const CLINIC_INFO = {
