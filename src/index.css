@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-plum: #331E36;
+  --color-plum-soft: #4A2D4F;
+  --color-aubergine: #260F26;
+  --color-bluegrey: #93A8AC;
+  --color-bluegrey-tint: #F2F5F6;
+  --color-bluegrey-mist: #E5ECEE;
+  --color-teal: #679293;
+  --color-teal-deep: #4A7172;
+  --color-teal-tint: #EEF4F4;
+  --color-rose: #9B6A6C;
+  --color-rose-deep: #805254;
+  --color-rose-tint: #F7F1F1;
+
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #260F26;
+    background-color: #FFFFFF;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+
+  :focus-visible {
+    outline: 2px solid #679293;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Organic architectural image masks */
+.mask-organic-hero {
+  border-radius: 38% 62% 54% 46% / 44% 38% 62% 56%;
+}
+
+.mask-arch-editorial {
+  border-radius: 14rem 14rem 1.5rem 1.5rem;
+}
+
+.mask-pebble-soft {
+  border-radius: 4.5rem 1.25rem 4.5rem 1.25rem;
+}
+
+.mask-contour-right {
+  border-radius: 1.5rem 6rem 1.5rem 6rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

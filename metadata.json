@@ -1,0 +1,6 @@
+{
+  "name": "Verbena Veterinary Clinic",
+  "description": "Modern companion animal healthcare offering preventive medicine, diagnostics, dental care, surgery, and compassionate veterinary consultations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
